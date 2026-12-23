@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Канцелярия — магазин канцтоваров</title>
+  <link rel="icon" href="/static/resources/Канцелярия.ico">
+  <link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+<div class="app">
+<header class="topbar">
+  <div class="brand" onclick="showPage('catalog')">
+    <img src="/static/resources/Канцелярия.png">
+    <div><b>Канцелярия</b><span>магазин канцтоваров</span></div>
+  </div>
+  <div class="top-actions">
+    <button class="icon-btn" onclick="showPage('cart')">🛒 <span>Корзина</span><em id="cartCount">0</em></button>
+    <div id="accountArea"><button class="login-btn" onclick="openLogin()">Войти</button></div>
+  </div>
+</header>
+<div class="layout">
+<aside class="sidebar">
+  <button id="nav-catalog" class="active" onclick="showPage('catalog')">▦ Каталог</button>
+  <button id="nav-cart" onclick="showPage('cart')">🛒 Корзина <span id="sideCartCount">0</span></button>
+  <button id="nav-orders" onclick="showPage('orders')">▣ Заказы</button>
+  <button id="nav-analytics" onclick="showPage('analytics')">▥ Аналитика</button>
+  <button id="nav-users" onclick="showPage('users')">♙ Пользователи</button>
+  <div class="side-note"><b>Тема 25 · УП.11</b><span>Все данные из предоставленного архива подключены к интерфейсу.</span></div>
+</aside>
+<main id="content" class="content"></main>
+</div>
+</div>
+<div id="modalRoot"></div>
+<div id="toast" class="toast hidden"></div>
+<script src="/static/app.js"></script>
+</body>
+</html>
